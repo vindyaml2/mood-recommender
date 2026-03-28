@@ -1,0 +1,90 @@
+/* 💜 BODY */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    /* 🌊 Animated purple gradient */
+    background: linear-gradient(135deg, #240046, #3c096c, #5a189a, #7b2cbf, #9d4edd);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+
+    color: white;
+
+    /* 🔥 CENTER CONTENT */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+padding-top: 80px;
+    height: 100vh;
+
+    overflow-x: hidden;
+}
+
+/* 🌊 BACKGROUND ANIMATION */
+@keyframes gradientMove {
+    0% { background-position: 0% }
+    50% { background-position: 100% }
+    100% { background-position: 0% }
+}
+
+/* 💜 CONTAINER */
+.container {
+    text-align: center;
+}
+
+/* 💜 TITLE */
+h1 {
+    font-size: 30px;
+    text-shadow: 0 0 15px #c77dff, 0 0 30px #9d4edd;
+    margin-bottom: 30px;
+}
+
+/* 💜 BUTTONS */
+button {
+    background: linear-gradient(45deg, #7b2cbf, #c77dff);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #9d4edd, #e0aaff);
+}
+
+/* 💎 SONG LIST */
+#songList {
+    margin-top: 30px;
+}
+
+/* 💜 SONG CARD */
+.song-card {
+    background: rgba(255,255,255,0.15);
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    width: 300px;
+    transition: 0.3s;
+}
+
+.song-card:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.25);
+}
+
+/* 🎵 LINKS */
+.song-card a {
+    text-decoration: none;
+    color: #ffd6ff;
+    font-weight: bold;
+}
+
+.song-card a:hover {
+    color: #ffffff;
+}
